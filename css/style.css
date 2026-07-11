@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    color:white;
+
+    background:
+    radial-gradient(circle at 20% 20%, rgba(138,43,226,.35), transparent 35%),
+    radial-gradient(circle at 80% 30%, rgba(0,140,255,.25), transparent 35%),
+    radial-gradient(circle at 50% 90%, rgba(170,0,255,.25), transparent 40%),
+    linear-gradient(135deg,#050505,#111122,#220044);
+
+    position:relative;
+}
+
+body::before{
+    content:"🎮 🕹️ 👾 🎮";
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:120px;
+    opacity:.05;
+    pointer-events:none;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:rgba(0,0,0,.45);
+    position:relative;
+    z-index:2;
+}
+
+header h1{
+    color:#b14cff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:88vh;
+    position:relative;
+    z-index:2;
+}
+
+.login-box{
+    width:360px;
+    padding:35px;
+    background:rgba(20,20,20,.88);
+    border-radius:18px;
+    box-shadow:0 0 25px rgba(177,76,255,.4);
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#b14cff;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    background:#2d2d2d;
+    color:white;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
+
+input::placeholder{
+    color:#aaa;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#8b2be2;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#b14cff;
+}
